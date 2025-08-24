@@ -4,11 +4,11 @@
 
 Step1: Use Hadamard Gate (ステップ１：アダマールゲート (H) の適用)
 
-    H|0> = 1/&radic;2(|0> + |1>)
+H|0> = 1/&radic;2(|0> + |1>)
 
 Step2 Use Phase Gate (ステップ２：位相ゲート (P) の適用)
 
-  P(&theta)
+  P(\theta)
 
 
 # 2　1/&radic;2(|0> + i|3>)
