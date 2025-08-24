@@ -10,7 +10,7 @@ Step2 Use Phase Gate (ステップ２：位相ゲート (P) の適用)
 
   P(${\theta}$)
 
-$ e^{i\theta} = \cos\theta + i\sin\theta $
+$e^{i\theta} = \cos\theta + i\sin\theta$
 
 # 2　1/&radic;2(|0> + i|3>)
 
