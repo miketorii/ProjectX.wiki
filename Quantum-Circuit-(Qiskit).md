@@ -2,7 +2,13 @@
 
 <img width="180" height="60" alt="q1" src="https://github.com/user-attachments/assets/ef2e8d1c-793a-4d6e-97e1-26f72ccd426c" />
 
+Step1: Use Hadamard Gate (ステップ１：アダマールゲート (H) の適用)
 
+    H|0> = 1/&radic;2(|0> + |1>)
+
+Step2 Use Phase Gate (ステップ２：位相ゲート (P) の適用)
+
+  P(&theta)
 
 
 # 2　1/&radic;2(|0> + i|3>)
